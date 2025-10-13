@@ -97,7 +97,7 @@ class AboutSection extends StatelessWidget {
                     ScreenSize.width * 0.005,
                   ), // glow thickness
                   child: CircleAvatar(
-                    backgroundImage: const AssetImage("assets/a.jpg"),
+                    backgroundImage: const AssetImage(Ima.profile),
                     radius: ScreenSize.width / 3.5,
                     backgroundColor: Colors.transparent,
                   ),
