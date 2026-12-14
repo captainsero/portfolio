@@ -67463,7 +67463,7 @@ k=t.p
 s=this.c
 q=this.d
 p=this.e?A.co(A.f([new A.ln(n,s,!0,B.lu,!0,o),B.Lo,new A.ln(m,q,!1,o,!0,o)],k),B.bG,B.T):A.cj(A.f([new A.ln(n,s,!0,B.lu,!1,o),B.d5,new A.ln(m,q,!1,o,!1,o)],k),B.af,B.a2,B.aw)
-return A.co(A.f([A.eu(o,A.co(A.f([l.$2(0,A.bK("Flutter apps for",o,o,r)),l.$2(1,A.bK("mobile, web and",o,o,r)),l.$2(2,A.bK("desktop.",o,o,A.dN("Newsreader",o,o,o,o,o,o,r.Kw(j.f,B.aL))))],k),B.S,B.aw),!1,o,!1,!1,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),A.cR(o,A.d8(a,24,36),o),A.cQ(new A.fJ(B.y2,A.bK("I'm Yasser Samir, a Flutter developer in Ismailia, Egypt. I build Clean Architecture apps for clients and mentor Flutter students at EasyLearn Academy.",o,o,A.afu(a,o)),o),B.lg,24,B.a7,B.am),A.cR(o,A.d8(a,32,44),o),A.cQ(p,B.AR,24,B.a7,B.am)],k),B.S,B.aw)}}
+return A.co(A.f([A.eu(o,A.co(A.f([l.$2(0,A.bK("Flutter apps for",o,o,r)),l.$2(1,A.bK("mobile, web and",o,o,r)),l.$2(2,A.bK("desktop.",o,o,A.dN("Newsreader",o,o,o,o,o,o,r.Kw(j.f,B.aL))))],k),B.S,B.aw),!1,o,!1,!1,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),A.cR(o,A.d8(a,24,36),o),A.cQ(new A.fJ(B.y2,A.bK("I\u2019m a passionate Flutter developer with 1 year of experience building cross-platform apps for Android, Windows, and Web. I focus on clean UI/UX, smooth performance, and scalable architecture.",o,o,A.afu(a,o)),o),B.lg,24,B.a7,B.am),A.cR(o,A.d8(a,32,44),o),A.cQ(p,B.AR,24,B.a7,B.am)],k),B.S,B.aw)}}
 A.axx.prototype={
 $2(a,b){return A.cQ(b,A.dd(0,150+a*90),24,B.AU,B.j6)},
 $S:413}
