@@ -191,8 +191,7 @@ class _HeroCopy extends StatelessWidget {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 540),
             child: Text(
-              "I'm Yasser Samir, a Flutter developer in Ismailia, Egypt. I build "
-              'Clean Architecture apps for clients and mentor Flutter students at EasyLearn Academy.',
+              "I’m a passionate Flutter developer with 1 year of experience building cross-platform apps for Android, Windows, and Web. I focus on clean UI/UX, smooth performance, and scalable architecture.",
               style: AppText.bodyLarge(context),
             ),
           ),
